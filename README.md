@@ -156,8 +156,8 @@ I also work on embedded systems, AI-assisted applications, automation, and creat
 
 <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=akshxdhh&theme=github_dark" alt="GitHub profile contribution summary" />
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=akshxdhh&show_icons=true&hide_border=true&bg_color=0B0F14&title_color=B8FF5C&text_color=CBD5E1&icon_color=69E7D4&include_all_commits=true" alt="GitHub statistics" />
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=akshxdhh&layout=compact&hide_border=true&bg_color=0B0F14&title_color=B8FF5C&text_color=CBD5E1" alt="Most used languages" />
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=akshxdhh&theme=github_dark" alt="GitHub statistics" />
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=akshxdhh&theme=github_dark" alt="Most used languages" />
 
 <img width="70%" src="https://streak-stats.demolab.com?user=akshxdhh&hide_border=true&background=0B0F14&ring=B8FF5C&fire=69E7D4&currStreakLabel=B8FF5C&sideLabels=9AA7B2&currStreakNum=F4F7F8&sideNums=F4F7F8&dates=697783" alt="GitHub contribution streak" />
 
