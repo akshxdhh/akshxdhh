@@ -1,25 +1,178 @@
-# 💫 About Me:
-I am Akshadh N from Kerala, India who is a student pursuing Bachelor's in Computer science engineering, always learning new things, ready for discussions and making new projects etc.
+<div align="center">
 
+<img src="./assets/hero.svg" width="100%" alt="Akshadh — Building what's next" />
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/akshadhhh) [![Reddit](https://img.shields.io/badge/Reddit-%23FF4500.svg?logo=Reddit&logoColor=white)](https://www.reddit.com/user/akshadhh/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:akshxdhh@gmail.com) 
+<a href="https://github.com/akshxdhh"><img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=500&size=18&duration=3200&pause=900&color=B8FF5C&center=true&vCenter=true&width=760&lines=Computer+Science+%26+Engineering+Student;Building+AI-powered+tools+and+software;Curious+about+systems%2C+ML%2C+and+creative+code" alt="Typing introduction" /></a>
 
-# 💻 Tech Stack:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Heroku](https://img.shields.io/badge/heroku-%23430098.svg?style=for-the-badge&logo=heroku&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Adobe After Effects](https://img.shields.io/badge/Adobe%20After%20Effects-9999FF.svg?style=for-the-badge&logo=Adobe%20After%20Effects&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) ![Adobe Creative Cloud](https://img.shields.io/badge/Adobe%20Creative%20Cloud-DA1F26.svg?style=for-the-badge&logo=Adobe%20Creative%20Cloud&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white) ![Adobe Premiere Pro](https://img.shields.io/badge/Adobe%20Premiere%20Pro-9999FF.svg?style=for-the-badge&logo=Adobe%20Premiere%20Pro&logoColor=white) ![Adobe Lightroom](https://img.shields.io/badge/Adobe%20Lightroom-31A8FF.svg?style=for-the-badge&logo=Adobe%20Lightroom&logoColor=white) ![Blender](https://img.shields.io/badge/blender-%23F5792A.svg?style=for-the-badge&logo=blender&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Playwright](https://img.shields.io/badge/-playwright-%232EAD33?style=for-the-badge&logo=playwright&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=akshxdhh&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://streak-stats.demolab.com/?user=akshxdhh&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=akshxdhh&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+[![GitHub](https://img.shields.io/badge/GitHub-akshxdhh-0B0F14?style=for-the-badge&logo=github&logoColor=B8FF5C)](https://github.com/akshxdhh)
+[![Email](https://img.shields.io/badge/Email-Contact-0B0F14?style=for-the-badge&logo=gmail&logoColor=B8FF5C)](mailto:akshxdhh@gmail.com)
+[![Instagram](https://img.shields.io/badge/Instagram-Connect-0B0F14?style=for-the-badge&logo=instagram&logoColor=B8FF5C)](https://instagram.com/akshadhhh)
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=akshxdhh&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+</div>
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+<img src="./assets/divider.svg" width="100%" alt="" />
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=akshxdhh&limit=5&theme=dark&combine_all_yearly_contributions=true)
+## 00 / PROFILE
 
----
-[![](https://komarev.com/ghpvc/?username=akshxdhh&icon=0&color=0)](https://visitcount.itsvg.in)
+I'm **Akshadh**, a Computer Science and Engineering student from Kerala, India.
+
+I build at the intersection of **software engineering, AI, and creative technology**. My work ranges from research-focused AI systems and productivity tools to computer-vision experiments and interactive browser experiences.
+
+**CURRENT INTERESTS**
+- Agentic workflows, retrieval systems, and applied machine learning
+- Full-stack application architecture and developer tooling
+- Computer vision, embedded systems, and low-level computing
+- Turning experimental ideas into usable software
+
+<sub>STATUS: LEARNING BY BUILDING · OPEN TO INTERESTING COLLABORATIONS</sub>
+
+<img src="./assets/divider.svg" width="100%" alt="" />
+
+## 01 / SELECTED BUILDS
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 01. Research Gap Analyzer
+
+**An agentic research assistant for discovering what papers leave unanswered.**
+
+A multi-stage pipeline for paper discovery, hybrid retrieval, context optimization, evidence synthesis, and research-gap analysis. Includes local RAG with BM25 and dense-vector retrieval.
+
+<code>Python</code> <code>FastAPI</code> <code>Next.js</code> <code>ChromaDB</code> <code>PostgreSQL</code> <code>Redis</code> <code>Docker</code>
+
+[↗ Repository](https://github.com/akshxdhh/research-gap-analyzer-v1)
+
+</td>
+<td width="50%" valign="top">
+
+### 02. StudyCommand
+
+**A desktop command center for focused study and exam preparation.**
+
+An Electron application built around study sessions, scheduling, progress tracking, exam countdowns, and background reminders.
+
+<code>Electron</code> <code>React</code> <code>TypeScript</code> <code>Vite</code> <code>Tailwind CSS</code>
+
+[↗ Repository](https://github.com/akshxdhh/StudyCommand)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 03. The Last Christmas Star
+
+**A 3D ASCII Christmas experience with sound-synchronized storytelling.**
+
+A browser-based interactive scene where a 3D tree, ornaments, gifts, and snowfall are rendered through a real-time ASCII visual layer.
+
+<code>Three.js</code> <code>WebGL</code> <code>GLSL</code> <code>Web Audio API</code> <code>JavaScript</code>
+
+[↗ Repository](https://github.com/akshxdhh/ascii-christmas) · [Live Demo](https://akshxdhh.github.io/ascii-christmas/)
+
+</td>
+<td width="50%" valign="top">
+
+### 04. Rock Paper Scissors — YOLOv8
+
+**Real-time hand-gesture detection through a webcam.**
+
+A custom-trained YOLOv8 model detects rock, paper, and scissors gestures, with local inference through OpenCV.
+
+<code>Python</code> <code>YOLOv8</code> <code>Ultralytics</code> <code>OpenCV</code>
+
+[↗ Repository](https://github.com/akshxdhh/Rock-Paper-Scissors-YOLOv8)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 05. Expense Tracker
+
+**A lightweight desktop expense manager.**
+
+A Java desktop application for recording, viewing, and managing expenses with local SQLite persistence.
+
+<code>Java</code> <code>Java Swing</code> <code>SQLite</code> <code>JDBC</code> <code>Maven</code>
+
+[↗ Repository](https://github.com/akshxdhh/Expense-Tracker-Using-Java)
+
+</td>
+<td width="50%" valign="top">
+
+### 06. More experiments
+
+I also work on embedded systems, AI-assisted applications, automation, and creative coding experiments.
+
+[↗ Browse all repositories](https://github.com/akshxdhh?tab=repositories)
+
+</td>
+</tr>
+</table>
+
+<img src="./assets/divider.svg" width="100%" alt="" />
+
+## 02 / TOOLKIT
+
+**LANGUAGES**
+
+![C++](https://img.shields.io/badge/C%2B%2B-263238?style=flat-square&logo=cplusplus&logoColor=B8FF5C)
+![Python](https://img.shields.io/badge/Python-263238?style=flat-square&logo=python&logoColor=B8FF5C)
+![Java](https://img.shields.io/badge/Java-263238?style=flat-square&logo=openjdk&logoColor=B8FF5C)
+![JavaScript](https://img.shields.io/badge/JavaScript-263238?style=flat-square&logo=javascript&logoColor=B8FF5C)
+![TypeScript](https://img.shields.io/badge/TypeScript-263238?style=flat-square&logo=typescript&logoColor=B8FF5C)
+![HTML5](https://img.shields.io/badge/HTML5-263238?style=flat-square&logo=html5&logoColor=B8FF5C)
+![CSS3](https://img.shields.io/badge/CSS3-263238?style=flat-square&logo=css3&logoColor=B8FF5C)
+
+**FRAMEWORKS & PLATFORMS**
+
+![React](https://img.shields.io/badge/React-263238?style=flat-square&logo=react&logoColor=B8FF5C)
+![Next.js](https://img.shields.io/badge/Next.js-263238?style=flat-square&logo=nextdotjs&logoColor=B8FF5C)
+![Node.js](https://img.shields.io/badge/Node.js-263238?style=flat-square&logo=nodedotjs&logoColor=B8FF5C)
+![FastAPI](https://img.shields.io/badge/FastAPI-263238?style=flat-square&logo=fastapi&logoColor=B8FF5C)
+![Electron](https://img.shields.io/badge/Electron-263238?style=flat-square&logo=electron&logoColor=B8FF5C)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind-263238?style=flat-square&logo=tailwindcss&logoColor=B8FF5C)
+![Three.js](https://img.shields.io/badge/Three.js-263238?style=flat-square&logo=threedotjs&logoColor=B8FF5C)
+
+**DATA, INFRASTRUCTURE & TOOLS**
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-263238?style=flat-square&logo=postgresql&logoColor=B8FF5C)
+![Redis](https://img.shields.io/badge/Redis-263238?style=flat-square&logo=redis&logoColor=B8FF5C)
+![SQLite](https://img.shields.io/badge/SQLite-263238?style=flat-square&logo=sqlite&logoColor=B8FF5C)
+![Docker](https://img.shields.io/badge/Docker-263238?style=flat-square&logo=docker&logoColor=B8FF5C)
+![Git](https://img.shields.io/badge/Git-263238?style=flat-square&logo=git&logoColor=B8FF5C)
+![GitHub](https://img.shields.io/badge/GitHub-263238?style=flat-square&logo=github&logoColor=B8FF5C)
+![OpenCV](https://img.shields.io/badge/OpenCV-263238?style=flat-square&logo=opencv&logoColor=B8FF5C)
+![YOLO](https://img.shields.io/badge/YOLO-263238?style=flat-square&logo=ultralytics&logoColor=B8FF5C)
+
+<img src="./assets/divider.svg" width="100%" alt="" />
+
+## 03 / GITHUB TELEMETRY
+
+<div align="center">
+
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=akshxdhh&theme=github_dark" alt="GitHub profile contribution summary" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=akshxdhh&show_icons=true&hide_border=true&bg_color=0B0F14&title_color=B8FF5C&text_color=CBD5E1&icon_color=69E7D4&include_all_commits=true" alt="GitHub statistics" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=akshxdhh&layout=compact&hide_border=true&bg_color=0B0F14&title_color=B8FF5C&text_color=CBD5E1" alt="Most used languages" />
+
+<img width="70%" src="https://streak-stats.demolab.com?user=akshxdhh&hide_border=true&background=0B0F14&ring=B8FF5C&fire=69E7D4&currStreakLabel=B8FF5C&sideLabels=9AA7B2&currStreakNum=F4F7F8&sideNums=F4F7F8&dates=697783" alt="GitHub contribution streak" />
+
+</div>
+
+<img src="./assets/divider.svg" width="100%" alt="" />
+
+## 04 / ELSEWHERE
+
+- **GitHub:** [@akshxdhh](https://github.com/akshxdhh)
+- **Email:** [akshxdhh@gmail.com](mailto:akshxdhh@gmail.com)
+- **Instagram:** [@akshadhhh](https://instagram.com/akshadhhh)
+- **Reddit:** [@akshadhh](https://www.reddit.com/user/akshadhh/)
+
+<div align="center">
+<img src="./assets/footer.svg" width="100%" alt="End of transmission — keep building, keep questioning" />
+<sub>Designed as a living log. Updated as the work evolves.</sub>
+</div>
